@@ -34,3 +34,4 @@ bin/
 .github/extensions/open-pr-board/state/
 .github/extensions/git-tag-manager/
 .vs
+config.bat

@@ -5,8 +5,8 @@
   "main": "./.github/scripts/catalog/update-readme.mjs",
   "private": true,
   "scripts": {
-    "start": "npm run build",
-    "build": "node ./.github/scripts/catalog/update-readme.mjs && node ./.github/scripts/catalog/generate-marketplace.mjs",
+    "start": "node init && npm run build",
+    "build": "node init && node ./.github/scripts/catalog/update-readme.mjs && node ./.github/scripts/catalog/generate-marketplace.mjs",
     "contributors:add": "all-contributors add",
     "contributors:report": "node ./.github/scripts/maintenance/contributor-report.mjs",
     "contributors:generate": "all-contributors generate",
